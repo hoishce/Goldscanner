@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.2.3
+akshare
+requests
+pyyaml
+apscheduler
+streamlit
+lxml
+html5lib
+beautifulsoup4
+streamlit-autorefresh

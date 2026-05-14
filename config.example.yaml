@@ -1,0 +1,70 @@
+notification:
+  bark_key: ""
+  bark_sound_normal: "birdsong"
+  bark_sound_important: "alarm"
+  bark_icon: ""
+  bark_url: ""
+  telegram_token: ""
+  telegram_chat_id: ""
+  telegram_proxy: ""
+
+data:
+  # manual / icbc / ccb
+  bank_gold_source: "icbc"
+  bank_gold_price_type: "active"
+  bank_gold_price_manual: 0
+  xau_usd_manual: 0
+  usd_cnh_manual: 0
+
+features:
+  enable_gold_stocks: true
+
+gold_stocks:
+  - "600547"
+  - "600489"
+  - "600988"
+  - "601899"
+  - "002155"
+  - "000975"
+  - "601069"
+  - "001337"
+
+thresholds:
+  premium_high: 7
+  premium_low: 1
+  gold_stock_hot_pct: 3.5
+
+  volatile_gold_move_yuan: 3
+  volatile_bank_gold_move_yuan: 6
+  volatile_xau_usd_move_pct: 0.5
+  volatile_gold_stock_move_pct: 2
+
+  data_divergence_warn_pct: 3.0
+  data_divergence_block_pct: 5.0
+
+  bank_discount_observe: -1.0
+  bank_discount_strong: -3.0
+  bank_premium_chase_risk: 5.0
+  bank_premium_extreme: 10.0
+
+  ref_drop_watch: -5.0
+  ref_drop_large: -15.0
+  ref_rise_watch: 5.0
+  ref_rise_large: 15.0
+
+  stock_hot_pct: 2.0
+  stock_very_hot_pct: 4.0
+  stock_cold_pct: -2.0
+
+runtime:
+  cooldown_minutes: 60
+  volatile_cooldown_minutes: 10
+
+database:
+  path: "data/goldedge.db"
+
+scheduler:
+  interval_minutes: 5
+  daily_report_hour: 21
+  daily_report_minute: 30
+
